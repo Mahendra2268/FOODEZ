@@ -65,6 +65,9 @@
     margin-top: 0px;
     
 }
+.explore li{
+    padding-top: 3px;
+}
 .explore a{
     text-decoration: none;
     
@@ -86,6 +89,9 @@
     padding-left: 10px;
     font-size: large;
 
+}
+.support li{
+    padding-top: 3px;
 }
 .support ul{
     list-style: none;
@@ -116,6 +122,9 @@
     font-size: large;
 
 }
+.Legal li{
+    padding-top: 3px;
+}
 .Legal ul{
     list-style: none;
     padding-left: 10px;
@@ -143,6 +152,9 @@
     padding-left: 10px;
     font-size: large;
 
+}
+.contact li{
+    padding-top: 3px;
 }
 .contact ul{
     list-style: none;
