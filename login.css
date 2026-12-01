@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+.logo{
+    height:250px;
+    width:250px;
+    border-radius:50%;
+    align-self:center;
+    margin-top:120px;
+    margin-right:40px;
+}
+.adding{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-between;
+   
+    border-radius:10px;
+    
+    
+}
+
+body {
+    background-image:url("https://images.unsplash.com/photo-1763683944575-0cf4358bbb50?q=80&w=1170&auto=format&fit=crop");
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    width: 400px;
+    padding: 40px 35px;
+    background: #19191f;
+    border-radius: 15px;
+    border: 1px solid #303039;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+    margin-top: 30px;
+    margin-bottom: 30px;
+     box-shadow:0 0 25px rgba(225, 165, 0, 0.699),
+                 0 0 10px 40px rgba(0, 0, 0, 0.6);
+}
+
+h1 {
+    color: white;
+    text-align: center;
+    margin-bottom: 35px;
+    font-size: 36px;
+}
+
+.input-group {
+    margin-bottom: 25px;
+}
+
+.input-group label {
+    display: block;
+    color: white;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    outline: none;
+    border-radius: 5px;
+    background: #f4f4e9;
+    font-size: 14px;
+}
+
+.input-group input:focus {
+    border: 2px solid #ff7135;
+}
+
+.forgot {
+    text-align: right;
+    margin-top: -12px;
+    margin-bottom: 25px;
+}
+
+.forgot a {
+    color: #cccccc;
+    font-size: 12px;
+    text-decoration: none;
+}
+
+.forgot a:hover {
+    color: #ff7135;
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background: #ff7135;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #e95b24;
+}
+
+.register {
+    text-align: center;
+    color: #cccccc;
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+.register a {
+    color: #ff7135;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register a:hover {
+    text-decoration: underline;
+}
+
+
+
+@media (max-width: 450px) {
+    .login-box {
+        width: 100%;
+        margin: 20px;
+        padding: 30px 22px;
+    }
+    .adding{
+        flex-direction: column;
+        align-items: center;
+    }
+}
