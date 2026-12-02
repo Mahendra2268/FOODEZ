@@ -5,13 +5,24 @@
     font-family: Arial, sans-serif;
 }
 .logo{
-    height:250px;
-    width:250px;
+    height:300px;
+    width:300px;
     border-radius:50%;
     align-self:center;
     margin-top:120px;
     margin-right:40px;
+    animation: logo-skew 2s linear forwards;
 }
+
+@keyframes logo-skew {
+    from {
+        transform: skewX(0deg);
+    }
+    to {
+        transform: skewX(30deg);
+    }
+}
+
 .adding{
     display:flex;
     flex-direction:row;
@@ -23,7 +34,7 @@
 }
 
 body {
-    background-image:url("https://images.unsplash.com/photo-1763683944575-0cf4358bbb50?q=80&w=1170&auto=format&fit=crop");
+    background-image:url("https://res.cloudinary.com/w0wgjwjk/image/upload/f_auto,q_auto/WhatsApp_Image_2026-12-02_at_3.35.16_PM");
     background-size: cover;
     min-height: 100vh;
     display: flex;
@@ -33,6 +44,7 @@ body {
 
 .login-box {
     width: 400px;
+    height:auto;
     padding: 40px 35px;
     background: #19191f;
     border-radius: 15px;
@@ -40,8 +52,7 @@ body {
     box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
     margin-top: 30px;
     margin-bottom: 30px;
-     box-shadow:0 0 25px rgba(225, 165, 0, 0.699),
-                 0 0 10px 40px rgba(0, 0, 0, 0.6);
+    
 }
 
 h1 {
