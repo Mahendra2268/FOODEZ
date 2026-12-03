@@ -278,3 +278,10 @@
 .food-lovers{
     color: #FF7626;
 }
+
+
+@media screen and (max-width: 576px){
+    .b2{
+        grid-template-columns: repeat(1,auto);
+    }
+}
