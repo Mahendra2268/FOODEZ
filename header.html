@@ -3,20 +3,23 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>header</title>
+    <title>FOODEZ</title>
     <link rel="stylesheet" href="header.css">
+    <link rel="stylesheet" href="section.css">
+    <link rel="stylesheet" href="middle.css">
+    <link rel="stylesheet" href="footer.css">
     
 </head>
 <body>
-    <div class = "main-body">
+    <div class="main-body" id="home">
         <div header class="header">
             <nav class="nav">
                 <img class="logo" src="https://res.cloudinary.com/w0wgjwjk/image/upload/f_auto,q_auto/FOODEZ_Deliciousness_Delivered">
                 <div class="details">
-                    <a href="index.html">Home</a>
-                    <a href="about.html">About</a>
-                    <a href="menu.html">Menu</a>
-                    <a href="contact.html">Contact</a>
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#menu">Menu</a>
+                    <a href="#contact">Contact</a>
                     <a class="login" href="login.html">Login</a>
                 </div>
             </nav>
@@ -24,12 +27,82 @@
         <main>
             <section class="banner">
                 <video class="banner-video" autoplay muted loop>
-                    <source src="https://res.cloudinary.com/pch1kglh/video/upload/gemini_generated_video_04a7490f.mp4" type="video/mp4">
+                    <source src="https://res.cloudinary.com/oninpgtw/video/upload/v1796278050/whatsapp_video_clean.mp4" type="video/mp4">
                 </video>
             </section>
         </main>
     </div>
-    <div class="bg">
+        <section class="features-section" id="about">
+            <h1 class="features-title">About</h1>
+
+        <div class="features-container">
+            <div class="feature-card">
+                <div class="feature-image">
+                    <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0"
+                         alt="Fine dining food">
+                </div>
+
+                <h2>Food Service</h2>
+                <p>Experience fine dining at the comfort of your home.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-image">
+                    <img src="https://images.unsplash.com/photo-1542838132-92c53300491e"
+                         alt="Fresh vegetables">
+                </div>
+
+                <h2>Fresh Food</h2>
+                <p>Fresh-cut fruits and vegetables directly from partner farms.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-image">
+                    <img src="https://media.istockphoto.com/id/1209972288/vector/red-banner-special-offer-with-megaphone-on-white-background-ribbon-of-discount-and-sale.jpg?s=612x612&w=0&k=20&c=R6La2-vwDzqpQW8pG8JLtUYy0B0aT7FtvTeHduWmzl0="
+                         alt="Special shopping offers">
+                </div>
+
+                <h2>Best Offers</h2>
+                <p>Food coupons & offers up to 50% OFF.</p>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="feature-card">
+                <div class="feature-image">
+                    <img src="https://images.unsplash.com/photo-1526367790999-0150786686a2"
+                         alt="Fast delivery">
+                </div>
+
+                <h2>Lightning Delivery</h2>
+                <p>Hot and fresh food delivered right to your doorstep.</p>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="feature-card">
+                <div class="feature-image">
+                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d"
+                         alt="Online secure payment">
+                </div>
+
+                <h2>Faster Payments</h2>
+                <p>Quick, seamless and secure payment experiences.</p>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="feature-card">
+                <div class="feature-image">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRaCA3ezRjDsRaFB8CDFbTiL_Ojjonyj2wVvPdmmlslyw&s=10"
+                         alt="Delicious food experience">
+                </div>
+
+                <h2>Amazing Food Experience</h2>
+                <p>Discover delicious flavours and unforgettable meals.</p>
+            </div>
+
+        </div>
+
+    </section>
+    <div class="bg" id="menu">
     <div>
         <h1 class="text">Menu</h1>
     </div>
@@ -52,9 +125,17 @@
         <p class="discount">20% OFF</p>
         <a class="card-a" href="dinner.html">View All →</a>
       </div>
+      <div class="image-container">
+        <img src="https://imgs.search.brave.com/MCkKJi8ZnIX5ewDeO-kOmqldNq0UxS-qtgfYkSRL_Wg/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/bWFnbmlmaWMuY29t/L3ByZW1pdW0tcGhv/dG8vaGVhbHRoeS13/b21lbi1maXRuZXNz/LWd5bS1ib2R5LWNh/cmUtYnktZWF0aW5n/LXZlZ2V0YWJsZS13/ZWlnaHQtdHJhaW5p/bmctc3BvcnQtY2x1/Yl80MzMwMC03MjIy/LmpwZz9nYT1HQTEu/MS4xNzQxMzMzMTkw/LjE3ODY2NDIzNzAm/c2VtdD1haXNfdGVz/dF9iJnc9NzQwJnE9/ODA" class="images">
+        <p class="button">Diet</p>
+        <p class="discount">20% OFF</p>
+        <a class="card-a" href="gym.html">View All →</a>
+      </div>
     </div>
     </div>
-    <div class="footer">
+    <div  >
+     
+    <div class="footer" id="contact">
         <div class="b1">
         <img src="https://res.cloudinary.com/w0wgjwjk/image/upload/f_auto,q_auto/delivery-man">
         <h2>FOOD<span class="span1">EZ</span></h2>
@@ -67,8 +148,8 @@
        <div class="explore"> <h4>Explore</h4>
         <ul>
             <li><a href="#home">Home</a></li>
-            <li><a href="#About">About Us</a></li>
-            <li><a href="OurMenu">Our Menu</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#menu">Our Menu</a></li>
             <li><a href="offers">Offers</a></li>
         </ul>
         </div>
@@ -76,7 +157,7 @@
         <div class="support">
             <h4>Support</h4>
             <ul>
-                <li><a href="#Contact">Contact Us</a></li>
+                <li><a href="#contact">Contact Us</a></li>
                 <li><a href="#Faqs">FAQs</a></li>
                 <li><a href="#help">Help Center</a></li>
                 <li><a class="#track">Track Order</a></li>

@@ -4,7 +4,7 @@
     box-sizing: border-box;
     font-family: Arial, sans-serif;
 }
-.logo{
+.logo1{
     height:300px;
     width:300px;
     border-radius:50%;
@@ -103,7 +103,7 @@ h1 {
     color: #ff7135;
 }
 
-button {
+.button {
     width: 100%;
     padding: 15px;
     background: #ff7135;
@@ -113,6 +113,7 @@ button {
     font-size: 16px;
     font-weight: bold;
     cursor: pointer;
+    text-decoration: none;
 }
 
 button:hover {
